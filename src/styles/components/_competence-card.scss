@@ -1,0 +1,159 @@
+@use"../abstract/mixins" as mixin;
+
+.competence-card{
+
+    @include mixin.glassmorphism(10px, rgba(49, 49, 49, 0.5), black, 0px);
+    width: 400px;
+    height: 500px;
+
+    /*display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;*/
+
+    display: grid;
+    grid-template-rows: 1fr 1fr 2fr 2fr;
+    place-items: center left;
+    grid-gap: 20px;
+
+    padding: 10px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    border: 2px solid grey;
+
+    transition: all 0.3s;
+
+    &:hover{
+
+        transform: scale(1.03);
+        background-color: rgba(var(--bg-color), 0.7);
+        border: 2px solid rgb(var(--bg-color));
+                
+        z-index: 100;
+
+
+
+        .competence-card__techno{
+
+
+            &-content{
+
+                background-color:  var(--color-techno);
+                color: var(--hover-color);
+
+            }
+
+
+        }
+
+
+    }
+
+
+    h3{
+
+        margin-top: 10px;
+        font-size: 30px;
+        font-weight: 600;
+        place-self: center center;
+
+    }
+
+
+    .competence-card__techno, .competence-card__tools{
+
+        align-self: self-start;
+
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 15px;
+
+        &-title{
+
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            font-size: 20px;
+            font-weight: 600;
+            gap: 5px;
+
+            &::after{
+
+                content: "";
+                width: 50px;
+                height: 3px;
+                background-color: white;
+                position: relative;
+
+
+            }
+
+        }
+
+
+        &-gallery{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+    }
+
+
+    .competence-card__techno-content{
+
+            display: flex;
+
+            flex-direction: row;
+            align-items: center;
+            gap: 10px;
+
+
+            padding: 5px 10px;
+            //color: black;
+            font-weight: 600;
+            background-color: rgba($color: #696969, $alpha: 1);
+            border-radius: 0px;
+            transition: all 0.3s ease-in-out;
+
+        }
+
+        .competence-card__tools-content{
+
+        }
+
+
+
+
+}
+
+
+
+@media screen and (max-width: 1024px)  {
+
+    .competence-card{
+
+        width: 70%;
+
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        height: auto;
+        padding: 10px 10px 30px 10px;
+
+        h3{
+
+            font-size: 40px;
+
+        }
+
+        .competence-card__description{
+
+            font-size: 18px;
+
+        }
+
+    }
+
+}

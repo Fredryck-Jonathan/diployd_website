@@ -1,0 +1,189 @@
+@use'../abstract/mixins' as mixin;
+@use'../abstract/variables' as variable;
+
+.quicknav{
+
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 100000;
+
+
+.quicknav__container{
+
+    width: 100%;
+
+}
+
+
+.quicknav__inactive{
+
+    transition: all 0.3s;
+    opacity: 0;
+    @include mixin.glassmorphism(15px, rgba(78, 78, 78, 0.8), rgba(61, 61, 61, 0.5), 0px);
+
+    color: white;
+
+
+    &.active{
+
+        opacity: 0.6;
+
+
+        &:hover{
+
+            opacity: 1;
+
+        }
+
+
+
+    }
+
+
+    button{
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+        transition: all 0.3s;
+
+    }
+    ion-icon{
+        font-size: 35px;
+        color: white;
+    }
+
+}
+
+
+
+.quicknav__active{
+
+
+    position: absolute;
+    top: -20px;
+    left: 0;
+
+    color: variable.$white;
+    @include mixin.glassmorphism(15px, rgba(78, 78, 78, 0.8), rgba(61, 61, 61, 0.5), 0px);
+
+    ion-icon{
+
+    color: variable.$white;
+        
+    }
+
+
+
+
+    display: flex;
+    flex-direction: column;
+
+    width: 320px;
+    min-height: 100vh;
+
+    padding: 20px 0px 0px 0px;
+    transform: translateX(100px);
+
+    gap: 30px;
+
+    transform-origin: top right;
+
+    transition: all 0.3s;
+
+    &.active{
+
+    transform: translateX(-232px);
+
+
+    }
+
+    .quicknav__active-logo{
+
+        width: 200px;
+        align-self: center;
+
+        img{
+
+            width: 100%;
+            object-fit: cover;
+
+        }
+
+    }
+
+
+
+    .quicknav__active-title{
+
+        font-size: 20px;
+        font-weight: 600;
+        width: 100%;
+        padding: 0px 20px;
+
+
+    }
+
+
+    .quicknav__active-nav{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+    }
+
+
+
+    ul{
+
+        display: flex;
+        flex-direction: column;
+
+
+        li{
+
+            display: flex;
+            align-items: center;
+
+            transition: all 0.3s;
+
+            a{
+
+
+                transition: all 0.3s;
+                padding: 10px 20px;
+
+                width: 100%;
+
+                &:hover{
+
+                    background-color: rgba($color: #292929, $alpha: 0.5);
+                }
+
+            }
+
+        }
+
+    }
+
+
+    button{
+
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        ion-icon{
+            font-size: 30px;
+            font-weight: 500;
+        }
+    }
+
+
+}
+}

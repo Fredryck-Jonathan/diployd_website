@@ -1,0 +1,63 @@
+.error-page{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+
+    &__container{
+
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+
+    }
+
+    .error-page__text{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        
+        h2{
+
+            font-size: 35px;
+
+
+        }
+
+        p{
+
+            font-size: 25px;
+
+        }
+
+    }
+
+    .error-page__link{
+
+        display: flex;
+        align-items: center;
+
+        padding: 10px 15px;
+        background-color: rgba($color: #000000, $alpha: 0.8);
+
+        color: white;
+
+        transition: all 0.3s;
+
+        &:hover{
+
+            background-color: black;
+
+        }
+
+    }
+
+
+}

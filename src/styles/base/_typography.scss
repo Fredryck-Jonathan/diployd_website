@@ -1,0 +1,42 @@
+*{
+
+    font-family: "Poppins", sans-serif;
+
+}
+
+
+h2{
+
+    font-weight: 600;
+    font-size: 40px;
+    place-self: center center;
+    grid-column: 1/3;
+
+
+}
+
+
+//Version Tablet
+@media screen and (max-width: 1024px)  {
+
+    h2{
+
+        padding-top: 20px;
+
+    }
+
+
+
+}
+
+
+//Version Tel
+@media screen and (max-width: 767px)  {
+
+
+
+
+
+
+
+}

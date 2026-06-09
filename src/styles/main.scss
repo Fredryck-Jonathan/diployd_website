@@ -1,0 +1,34 @@
+//Base
+@use './base/reset';
+@use './base/typography';
+@use './base/sections';
+
+
+//components
+@use"./components/arrow";
+@use"./components/quicknav";
+@use"./components/portfolio-card";
+@use"./components/bento-card";
+@use"./components/form-contact";
+@use"./components/competence-card";
+
+//layouts
+@use './layouts/header';
+@use './layouts/footer';
+
+
+
+
+//sections
+@use './sections/homepage/hero';
+@use './sections/homepage/about';
+@use './sections/homepage/competences';
+@use './sections/homepage/services';
+@use './sections/homepage/portfolio';
+@use './sections/homepage/contact';
+
+
+//Pages
+@use './pages/error-page';
+@use './pages/home-page';
+@use './pages/portfolio-page'

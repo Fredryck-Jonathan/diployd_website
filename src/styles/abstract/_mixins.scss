@@ -1,0 +1,10 @@
+// Définition du mixin
+@mixin glassmorphism($blur: 10px, $bg-color: rgba(0, 0, 0, 0.3), $border-color: rgba(255,255,255,0.3), $radius: 15px) {
+  background: $bg-color;
+  border-radius: $radius;
+  backdrop-filter: blur($blur);
+  -webkit-backdrop-filter: blur($blur); // Safari
+  border: 1px solid $border-color;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+
+}

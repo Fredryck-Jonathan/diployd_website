@@ -1,0 +1,88 @@
+@use"../abstract/variables" as variable;
+
+
+.section{
+
+    height: 100vh;
+    min-width: 100%;
+
+
+    .arrow{
+        grid-column: 1/3;
+        grid-row: 3/4;
+
+    }
+
+    &.white-bg{
+
+    background-color: variable.$white;
+    color: variable.$green-dark;
+
+    }
+
+    &.green-bg{
+
+    background: linear-gradient(to left, variable.$green-primary, variable.$green-secondary );
+    color: variable.$white;
+
+    }
+
+
+}
+
+
+.section__container{
+
+    display: grid;
+    height: 100%;
+    grid-template-rows: 1fr 5fr 0.7fr;
+    grid-gap: 20px;
+
+}
+
+
+//Version Tablet
+@media screen and (max-width: 1024px)  {
+
+    .section{
+
+        height: auto;
+        min-height: 100vh;
+        width: 100%;
+
+    }
+
+    .section__container{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        gap: 25px;
+
+    }
+
+
+}
+
+
+//Version Tel
+@media screen and (max-width: 720px)  {
+
+
+        .section__container{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        gap: 30px;
+
+    }
+
+
+
+
+}
